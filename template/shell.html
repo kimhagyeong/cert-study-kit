@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="{{DESCRIPTION}}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/*__STYLE__*/
+</style>
+</head>
+<body>
+<header class="topbar">
+  <button class="btn" id="menu-btn" aria-controls="rail" aria-expanded="false">목차</button>
+  <b>{{TITLE}}</b>
+  <span class="tb-r"><a class="btn" href="#/exam">시험</a><a class="btn" href="#/q">색인</a></span>
+</header>
+<div class="app">
+  <nav class="rail" id="rail" aria-label="목차">
+    <a class="brand" href="#/"><b>{{TITLE}}</b><span>{{CODE}} · {{COUNT}}문항</span></a>
+    <div class="rail-nav">
+      <a href="#/" data-route="/">개념 지도</a>
+      <a href="#/q" data-route="/q">문항 색인 <small>{{COUNT}}</small></a>
+<!--CUES-->      <a href="#/cues" data-route="/cues">패턴 암기 노트</a>
+<!--/CUES-->      <a href="#/exam" data-route="/exam">모의시험</a>
+      <a href="#/notes" data-route="/notes">오답·책갈피 노트 <small id="rail-notes-n"></small></a>
+      <a href="#/review" data-route="/review">핵심 규칙 모음</a>
+    </div>
+    <div id="rail-topics"></div>
+  </nav>
+  <main class="main" id="main"></main>
+</div>
+<div class="scrim" hidden></div>
+<!--__TEMPLATES__-->
+<script type="application/json" id="study-data">/*__DATA__*/</script>
+<script>
+/*__APP__*/
+</script>
+</body>
+</html>

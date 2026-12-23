@@ -1,0 +1,21 @@
+<p class="lede">전송 계층에서는 두 가지만 먼저 구분합니다. <b>도착을 보장하는가</b>(TCP), <b>지연을 줄이는가</b>(UDP).</p>
+<h2>TCP는 확인하고, UDP는 보내기만 한다</h2>
+<figure class="fig"><div class="canvas"><svg viewBox="0 0 680 190" role="img" aria-label="TCP는 데이터를 보낸 뒤 확인 응답을 받고, UDP는 확인 없이 계속 보낸다">
+<defs><marker id="protocol-a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" class="ah"/></marker></defs>
+<text x="160" y="24" text-anchor="middle" class="t-b">TCP</text>
+<rect x="20" y="40" width="80" height="120" rx="5" class="box"/><text x="60" y="105" text-anchor="middle">보내는 쪽</text>
+<rect x="220" y="40" width="80" height="120" rx="5" class="box"/><text x="260" y="105" text-anchor="middle">받는 쪽</text>
+<line x1="102" y1="75" x2="218" y2="75" class="edge" marker-end="url(#protocol-a)"/><text x="160" y="67" text-anchor="middle" class="t-sm">데이터</text>
+<line x1="218" y1="130" x2="102" y2="130" class="edge" marker-end="url(#protocol-a)"/><text x="160" y="122" text-anchor="middle" class="t-sm">확인 응답</text>
+<text x="520" y="24" text-anchor="middle" class="t-b">UDP</text>
+<rect x="380" y="40" width="80" height="120" rx="5" class="box"/><text x="420" y="105" text-anchor="middle">보내는 쪽</text>
+<rect x="580" y="40" width="80" height="120" rx="5" class="box"/><text x="620" y="105" text-anchor="middle">받는 쪽</text>
+<line x1="462" y1="75" x2="578" y2="75" class="edge" marker-end="url(#protocol-a)"/><line x1="462" y1="100" x2="578" y2="100" class="edge" marker-end="url(#protocol-a)"/><line x1="462" y1="125" x2="578" y2="125" class="edge" marker-end="url(#protocol-a)"/>
+<text x="520" y="67" text-anchor="middle" class="t-sm">데이터만</text>
+</svg></div><figcaption>TCP는 확인 응답이 없으면 다시 보내고, UDP는 기다리지 않습니다.</figcaption></figure>
+<div class="table-wrap"><table class="cmp"><thead><tr><th></th><th>TCP</th><th>UDP</th></tr></thead><tbody>
+<tr><th>연결 설정</th><td>있음</td><td>없음</td></tr><tr><th>재전송</th><td class="pick">함</td><td>안 함</td></tr><tr><th>지연</th><td>큼</td><td class="pick">작음</td></tr><tr><th>쓰는 곳</th><td>웹, 메일, 파일</td><td>음성, 영상, DNS 조회</td></tr></tbody></table></div>
+<h2>지문에서 찾을 말</h2>
+<dl class="signal-map"><dt>순서대로, 빠짐없이</dt><dd>TCP</dd><dt>손실보다 지연</dt><dd>UDP</dd><dt>이름을 IP 주소로</dt><dd>DNS</dd></dl>
+<aside class="rule"><b>기억할 규칙</b><ul><li>보장이 필요하면 TCP, 속도가 먼저면 UDP입니다.</li><li>SSH 22, SMTP 25, DNS 53, HTTP 80, HTTPS 443</li></ul></aside>
+<ol data-check><li>TCP와 UDP의 차이를 한 문장으로 설명할 수 있다</li><li>자주 쓰는 포트 다섯 개를 말할 수 있다</li><li>DNS가 하는 일을 설명할 수 있다</li></ol>

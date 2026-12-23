@@ -1,0 +1,5 @@
+[
+  { "topic": "protocol", "cue": ["순서대로", "빠짐없이"], "answer": "TCP", "trap": "UDP", "hook": "보장하면 TCP", "qs": [1] },
+  { "topic": "protocol", "cue": ["지연을 줄이는"], "answer": "UDP", "trap": "TCP", "hook": "급하면 UDP", "qs": [10] },
+  { "topic": "code", "cue": ["나중에 넣은", "먼저 나오는"], "answer": "스택", "trap": "큐", "hook": "접시 쌓기", "qs": [9] }
+]

@@ -1,0 +1,12 @@
+{
+  "domains": [
+    { "id": "net", "title": "네트워크", "weight": 40 },
+    { "id": "data", "title": "데이터와 코드", "weight": 60 }
+  ],
+  "topics": [
+    { "id": "protocol", "domain": "net", "title": "프로토콜과 포트", "scope": "TCP와 UDP, 자주 쓰는 포트, DNS" },
+    { "id": "address", "domain": "net", "title": "IP 주소", "scope": "사설 주소, 서브넷 크기" },
+    { "id": "sql", "domain": "data", "title": "SQL 기초", "scope": "조인, 집계, NULL" },
+    { "id": "code", "domain": "data", "title": "코드 읽기", "scope": "반복문, 자료 구조" }
+  ]
+}

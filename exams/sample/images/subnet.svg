@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 200" width="520" height="200" font-family="sans-serif" font-size="14" text-anchor="middle">
+  <rect width="520" height="200" fill="#ffffff"/>
+  <rect x="10" y="10" width="500" height="180" rx="8" fill="none" stroke="#5d6f74" stroke-dasharray="6 5"/>
+  <text x="260" y="36" fill="#15242a" font-weight="bold">사무실 네트워크 192.168.10.0/24</text>
+  <g stroke="#5d6f74" stroke-width="1.5"><path d="M260 95 L110 135 M260 95 L260 135 M260 95 L410 135"/></g>
+  <rect x="205" y="55" width="110" height="40" rx="5" fill="#dcecee" stroke="#0c6878"/><text x="260" y="80" fill="#15242a">공유기</text>
+  <g fill="#ffffff" stroke="#15242a"><rect x="65" y="135" width="90" height="36" rx="5"/><rect x="215" y="135" width="90" height="36" rx="5"/><rect x="365" y="135" width="90" height="36" rx="5"/></g>
+  <g fill="#15242a"><text x="110" y="158">단말 1</text><text x="260" y="158">단말 2</text><text x="410" y="158">단말 N</text></g>
+</svg>

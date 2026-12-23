@@ -1,0 +1,16 @@
+# 시험 팩은 기본으로 올리지 않습니다. 기출 문항이나 교재 내용이 실수로 공개되는 것을 막기 위해서입니다.
+# 직접 만든 문항이라 공개해도 되는 팩만 아래에 !exams/<id>/ 로 예외를 추가하세요.
+exams/*
+!exams/sample/
+source/
+deploy.local.json
+
+dist/
+cloudflare/public/
+cloudflare/wrangler.toml
+cloudflare/site.generated.js
+cloudflare/.wrangler/
+cloudflare/.dev.vars
+node_modules/
+__pycache__/
+.gstack/

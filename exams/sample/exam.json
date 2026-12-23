@@ -1,0 +1,11 @@
+{
+  "id": "sample",
+  "title": "IT 기초 샘플 노트",
+  "shortTitle": "샘플 노트",
+  "code": "SAMPLE",
+  "subtitle": "형식 예시 · 실제 시험이 아닙니다",
+  "description": "cert-study-kit이 지원하는 문항 형식을 모두 담은 자작 샘플",
+  "counts": [5, 10, 0],
+  "passPercent": 60,
+  "searchHint": "예: SQL, 포트, 7"
+}
